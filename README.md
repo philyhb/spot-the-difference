@@ -1,3 +1,7 @@
+![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)
+![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/philyhb/spot-the-difference/rank.svg)
+![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/philyhb/spot-the-difference/reward.svg)
+
 # Spot the Difference
 
 A single-file spot-the-difference game built for the make.fun bounty:
